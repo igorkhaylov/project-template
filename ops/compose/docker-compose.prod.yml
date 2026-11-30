@@ -145,7 +145,7 @@ services:
           memory: 320m
 
   db:
-    image: postgres:17.11
+    image: postgres:17.12
     logging: *default-logging
     environment:
       POSTGRES_DB: ${POSTGRES_DB}
